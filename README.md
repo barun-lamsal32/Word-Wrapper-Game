@@ -43,25 +43,10 @@ word-wrapper-game/
 ├── style.css
 ├── js.js
 ├── README.md
-└── screenshots/
-    ├── game.png
-    └── result.png
+
 ```
 
----
 
-## Future Improvements
-
-- Keyboard support
-- Automatic cursor movement
-- Backspace navigation
-- Duplicate-letter handling (Wordle algorithm)
-- Better animations
-- Mobile optimization
-- Score tracking
-- Dark/Light mode
-
----
 
 ## Author
 
