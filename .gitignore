@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Node.js (ignore if you don't use Node)
+node_modules/
+
+# Log files
+*.log
+
+# Environment variables (if added later)
+.env
+
+script.js
